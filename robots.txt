@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /assets/tools/
-
-Sitemap: https://www.anticoflowsystem.com/sitemap.xml
